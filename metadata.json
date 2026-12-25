@@ -1,0 +1,6 @@
+{
+  "name": "Acquire",
+  "description": "A clean, modern single-player web implementation of Sid Sackson's classic hotel chain and stock acquisition board game, with AI opponents and a multiplayer-ready room slug architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

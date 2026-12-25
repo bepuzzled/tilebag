@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+rl/*.so
+rl/acquire_cuda_bench
+rl/checkpoints/
+rl/checkpoints_*/
+rl/.venv/
+rl/__pycache__/
